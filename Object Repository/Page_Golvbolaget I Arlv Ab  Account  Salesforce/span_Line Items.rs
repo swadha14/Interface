@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Line Items</name>
+   <tag></tag>
+   <elementGuidId>7d24c96b-363a-49a4-bfdc-d53220888614</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='wrapper-body']/div/div/runtime_platform_actions-executor-lwc-screen/c-int_-create-order-s-o/c-int-_-create-order/section/div/div[2]/div/div/lightning-vertical-navigation/nav/slot/lightning-vertical-navigation-section/div/div/slot/div[2]/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>b56ca899-0f88-41c6-8962-bad6a9cd88a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>nav-label</value>
+      <webElementGuid>37b55a32-434c-4bd4-896b-39b33093d0ca</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Line Items</value>
+      <webElementGuid>a113f57d-12b5-4b3f-a0a2-4003bb8db6ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;wrapper-body&quot;)/div[@class=&quot;quick-actions-panel&quot;]/div[@class=&quot;slds-modal__content&quot;]/runtime_platform_actions-executor-lwc-screen[1]/c-int_-create-order-s-o[1]/c-int-_-create-order[1]/section[@class=&quot;slds-modal slds-fade-in-open slds-modal_large&quot;]/div[@class=&quot;slds-modal__container&quot;]/div[@class=&quot;slds-modal__content custom-navigation&quot;]/div[@class=&quot;slds-grid&quot;]/div[@class=&quot;slds-col slds-1-of-8 slds-is-absolute&quot;]/lightning-vertical-navigation[1]/nav[@class=&quot;slds-nav-vertical&quot;]/slot[1]/lightning-vertical-navigation-section[1]/div[@class=&quot;slds-nav-vertical__section&quot;]/div[1]/slot[1]/div[@class=&quot;custom-nav-item slds-grid slds-p-vertical_x-small slds-p-horizontal_x-small&quot;]/span[@class=&quot;nav-label&quot;]</value>
+      <webElementGuid>1cda878d-9eff-4a23-8c52-829a093e36fd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='wrapper-body']/div/div/runtime_platform_actions-executor-lwc-screen/c-int_-create-order-s-o/c-int-_-create-order/section/div/div[2]/div/div/lightning-vertical-navigation/nav/slot/lightning-vertical-navigation-section/div/div/slot/div[2]/span</value>
+      <webElementGuid>5e6ecbe3-dc0e-4cc5-8559-58ec9219937b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Line Items'])[1]/following::span[1]</value>
+      <webElementGuid>f32bfd47-3a1f-45cf-b665-c6a71c2114a2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Header'])[2]/following::span[3]</value>
+      <webElementGuid>8de0aff1-666d-4e73-8727-4bb96955174f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Inventory'])[1]/preceding::span[1]</value>
+      <webElementGuid>5628ce2d-41b6-4688-b519-4c393487de1b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Inventory'])[2]/preceding::span[3]</value>
+      <webElementGuid>4b9b21cf-a7ed-4416-90d3-d1e1dd354c59</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//slot/div[2]/span</value>
+      <webElementGuid>fbe7d9b5-117a-4f65-852b-875b19cc834d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Line Items' or . = 'Line Items')]</value>
+      <webElementGuid>bdc764ae-0d3a-4ded-94f8-d2fb6d425742</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
